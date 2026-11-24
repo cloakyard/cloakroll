@@ -10,7 +10,6 @@ public actor ThumbnailPipeline {
     }
 
     private struct Request {
-        let id: UUID
         let key: ThumbnailKey
         let generation: UUID
         let load: @Sendable () async throws -> Data
@@ -127,7 +126,7 @@ public actor ThumbnailPipeline {
             }
             let identifier = UUID()
             requests[identifier] = Request(
-                id: identifier, key: key, generation: generation, load: load, priority: priority,
+                key: key, generation: generation, load: load, priority: priority,
                 consumers: [consumerID: consumer]
             )
             currentRequests[key] = identifier
