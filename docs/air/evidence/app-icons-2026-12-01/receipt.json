@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-01",
-  "scope": "Product icon, public website, social and sample-window artwork",
+  "scope": "Product icon, public website, social, sample-window and installer artwork",
   "website": {
     "engines": [
       "chromium",
@@ -66,5 +66,31 @@
     "icnsBytes": 61854,
     "coreTests": 84,
     "hostedTests": 246
+  },
+  "installer": {
+    "appVersion": "0.1.0",
+    "build": "20261124.1",
+    "appSignature": "ad hoc",
+    "imageFormat": "UDZO",
+    "verifiedBundleEntries": 134,
+    "imageSha256": "1eac1308eb58fd919fd7deff518af810030f2f0f2e0c821ce1a0303d6ab090de",
+    "backgroundSizePixels": [
+      1520,
+      1140
+    ],
+    "dotsPerInch": 144,
+    "finderIconSizePoints": 96,
+    "finderWindowReviewed": true,
+    "applicationsTarget": "/Applications",
+    "guide": {
+      "file": "Install Guide.txt",
+      "document": "folded paper with a printed graphite question mark",
+      "verifiedPlainTextSha256": "5b51d863cb613ff9b51f807f6ef6732e77f259ff7651e47a84dc460e3a3c0a90",
+      "sourceSvgSha256": "19a62d575090c823be9297d8163bed942da13abd4e8f2ff2d141df1113fbc781",
+      "finderCustomIconFlag": true,
+      "stagedAndMountedResourceForksMatch": true,
+      "mountedResourceForkBytes": 694497,
+      "mountedResourceForkSha256": "336ee5a9bdc7e1551c22aee6016c58dbda1bb4234cb0fc2fe02398cab55f8cda"
+    }
   }
 }

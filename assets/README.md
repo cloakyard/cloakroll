@@ -54,7 +54,7 @@ represent an actual asset's metadata, transfer size or backup state.
 
 ## Air installer and README captures
 
-The Air installer uses a light neutral background, native type, a directional arrow and Finder’s app and Applications icons. The header pairs the canonical Cloakyard mark with its name. The draggable app and the mounted volume use CloakRoll’s own icon. The editable AppKit source is `apps/macos/scripts/dmg/background.swift`. Its export is `assets/dmg/background.png` (1520×1140 pixels at 144 dpi on a 760×570-point canvas). See the [Mac release guide](../docs/MAC-RELEASE.md) for the original mark, regeneration commands and mounted checks.
+The Air installer uses a light neutral background, native type, a directional arrow and Finder’s app and Applications icons. The header pairs the canonical Cloakyard mark with its name. The draggable app and the mounted volume use CloakRoll’s own icon. The plain-text Install Guide displays a graphite question mark on the shared [folded-paper help icon](../apps/macos/scripts/dmg/install-guide.svg). The editable AppKit source is `apps/macos/scripts/dmg/background.swift`. Its export is `assets/dmg/background.png` (1520×1140 pixels at 144 dpi on a 760×570-point canvas). See the [Mac release guide](../docs/MAC-RELEASE.md) for the original mark, regeneration commands and mounted checks.
 
 `assets/screenshots/library-light.png` and `library-dark.png` show the current native app
 with its illustrated sample library. Capture a Debug build at 1100 × 740 points using
