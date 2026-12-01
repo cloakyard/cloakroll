@@ -9,7 +9,7 @@ struct LibrarySectionHeader: View {
 
     var body: some View {
         let target = model.dateGroupTarget(sectionID: section.id)
-        label.glassEffect(.regular, in: .capsule)
+        label.modifier(FloatingChrome(shape: Capsule()))
             .contentShape(Capsule())
             .contextMenu { DateGroupSelectionActions(model: model, target: target, didSelect: onSelection) }
             .accessibilityElement(children: .combine)

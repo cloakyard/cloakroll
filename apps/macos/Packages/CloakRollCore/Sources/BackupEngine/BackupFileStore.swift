@@ -17,7 +17,6 @@ struct VerifiedStagedOriginal: Sendable {
 
 struct FinalizedOriginal: Sendable {
     let relativePath: String
-    let byteCount: Int64
     let sha256: String
 }
 
@@ -141,7 +140,7 @@ final class BackupFileStore: @unchecked Sendable {
         try staged.descriptor.sync()
         _ = unlinkat(staging.value, staged.container, AT_REMOVEDIR)
         try staging.sync()
-        return FinalizedOriginal(relativePath: relativePath, byteCount: evidence.bytes, sha256: evidence.sha256)
+        return FinalizedOriginal(relativePath: relativePath, sha256: evidence.sha256)
     }
 
     func verifyExisting(relativePath: String, expectedByteCount: Int64, sha256: String) throws -> Bool {

@@ -61,7 +61,7 @@ private struct BackupBarPlacement: ViewModifier {
             if isVisible {
                 BackupBar(model: model, horizontalInset: 12)
                     .frame(maxWidth: 680)
-                    .glassEffect(.regular, in: .rect(cornerRadius: 16))
+                    .modifier(FloatingChrome(shape: RoundedRectangle(cornerRadius: 16)))
                     .frame(maxWidth: .infinity)
                     .padding(12)
             }

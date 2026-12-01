@@ -1,19 +1,19 @@
 ---
 name: CloakRoll website — Cloakyard Air
-version: 1.8.3
+version: 1.8.4
 status: approved
-date: 2026-11-24
+date: 2026-12-01
 scope: complete-web-product
 source-repository: https://github.com/cloakyard/cloakyard
 source-directory: design/air
-family-contract-sha256: 3ceb15c677e60d98b81d2f4af735bf5cad8c045ca1bb7623cf0f5cc7f94245f7
+family-contract-sha256: 51f6a3ac469a242a49e43485893786440892a2e52511efba77e619f660eb7c5e
 ---
 
 <!-- BEGIN CLOAKYARD AIR CONTRACT -->
 
 # Cloakyard Air design contract
 
-Version: **1.8.3 — compact editor export** · Direction: **Air** · Updated: **2026-11-24**
+Version: **1.8.4 — family and product marks** · Direction: **Air** · Updated: **2026-12-01**
 
 The detailed Air system is **locked for implementation**. On 2026-10-13 the user
 authorized one final agent review followed by implementation; that review is
@@ -139,6 +139,15 @@ quiet blue indicator. It does not depend on a framework's default component skin
   10px inner corner. Do not accumulate unrelated radii or padded card layers.
 - Icon art uses the existing Lucide family at 1.6 stroke for 18–24px UI icons;
   preserve original family/product marks. No decorative icon backplates everywhere.
+
+### Family and product marks
+
+Use the circular mark in browser headers, tabs, the directory and social cards.
+Installed apps and home-screen bookmarks use the square launcher artwork. The
+field uses Air’s soft surface in each appearance. The product’s own colours
+belong to its foreground drawing, including its frosted or refractive layers.
+On macOS, retain the editable Icon Composer layers and export native renditions
+from that project. Keep both vector masters in the product checkout.
 
 ### A restrained, ownable blue signature
 
@@ -1443,3 +1452,18 @@ journeys across all apps; it is not inferred from the pilot alone.
 - Required website gates: `npm run verify`, `npm run check:worker`, portable Air
   validation, responsive light/dark/keyboard/coarse/enlarged-text and no-JS checks.
   Record scope and evidence in `docs/air/`; native/hardware acceptance stays separate.
+
+## Finder installer artwork
+
+The installer has a single light Air canvas, system typography, a family wordmark
+and a neutral arrow connecting the app and Applications. Finder supplies both
+draggable items and their labels. The Install Guide is a real text file with a
+custom folded-paper icon. A graphite question mark printed on the light sheet
+identifies it as a help document. Keep the guide legible beside the app at Finder’s 96 pt size and
+in a 32 px preview.
+
+The standalone sources live in `apps/macos/scripts/dmg/`. The background renderer
+reads `installer.json` for the product name, website and minimum macOS version.
+The guide helper attaches `install-guide.svg` to the staged text file before the
+disk image is built. Inspect a mounted read-only DMG with its actual Finder
+items and confirm the guide contents and Applications alias.

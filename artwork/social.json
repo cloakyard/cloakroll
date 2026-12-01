@@ -2,7 +2,7 @@
   "name": "CloakRoll",
   "url": "https://roll.cloakyard.com/",
   "dist": "apps/site/dist",
-  "logo": "apps/site/public/cloakroll-mark.svg",
+  "logo": "apps/site/public/cloakroll-mark-light.svg",
   "output": "assets/social/og.png",
   "artwork": ".roll-frame",
   "headline": [
@@ -14,6 +14,6 @@
     "from your iPhone to your Mac."
   ],
   "artAlt": "A filmstrip of illustrated landscapes, flowers and city scenes.",
-  "imageAlt": "CloakRoll — Your memories. In your hands. A filmstrip of illustrated landscapes, flowers and city scenes.",
-  "imagePath": "/og.png?v=air-1.7.5"
+  "imageAlt": "CloakRoll \u2014 Your memories. In your hands. A filmstrip of illustrated landscapes, flowers and city scenes.",
+  "imagePath": "/og.png?v=air-icons-20261201"
 }
