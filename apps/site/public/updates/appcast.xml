@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <item>
             <title>0.1.0</title>
+            <pubDate>Tue, 01 Dec 2026 22:13:23 +0530</pubDate>
+            <sparkle:version>20261201.1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# CloakRoll 0.1.0 Beta
+
+Build 20261201.1 for Apple silicon and macOS 26 or later.
+
+The new icon frames a mountain landscape inside an archival film negative. The Dock, sidebar and About window use the new artwork. The Finder installer has a folded-page help icon on the Install Guide text file.
+
+Download `CloakRoll-v0.1.0-beta.20261201.1.dmg`, open it and drag CloakRoll into Applications. This prerelease uses ad hoc signing and is unnotarized. If macOS blocks first launch, see [Apple’s opening guidance](https://support.apple.com/en-us/102445).
+
+Existing users can choose **Settings → About → Check for Updates**. Sparkle verifies the signed feed and archive. The release includes SHA-256 checksums for the installer and update ZIP.
+]]></description>
+            <enclosure url="https://github.com/cloakyard/cloakroll/releases/download/v0.1.0-beta.20261201.1/CloakRoll-20261201.1.zip" length="8265899" type="application/octet-stream" sparkle:edSignature="l3bZLOX67t5B2e8BlLnaLpeqcawidn/Qjwnfv7oE0leBYnaUP9fplV7w3JT2G8tDWyX8LeYUmVvYuq1XHntLDw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 18 Nov 2026 20:42:06 +0530</pubDate>
             <sparkle:version>20261118.6</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -20,6 +39,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Y2k3YNGz42M6GR+Bw2vAc6CU7dSG2ViNdvL12blu30b+q9spNKaWWAeRRLMNaLKPLKInqLEKzis3YhC/4Cm6DA==
-length: 1336
+edSignature: uCXaqA5UB/qDmGAS6j/5go/cUvqRess3WzXoO07t29/H88Qu/6NKhgoeBHLudJUkFrxMeVCHLPNwQJ8cZX1yBg==
+length: 2870
 -->
