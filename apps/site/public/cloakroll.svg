@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" role="img" aria-labelledby="name description">
+  <title id="name">CloakRoll · Square</title>
+  <desc id="description">One cut frame of photographic film holds the complete apricot sun, distant violet mountain and frosted foreground ridge. Open sprocket holes run above and below the exposure.</desc>
+  <defs>
+    <clipPath id="tile-clip">
+      <path d="M 51.144 2 L 76.856 2 C 97.449 2 107.138 2 116.569 11.431 C 126 20.862 126 30.551 126 51.144 L 126 76.856 C 126 97.449 126 107.138 116.569 116.569 C 107.138 126 97.449 126 76.856 126 L 51.144 126 C 30.551 126 20.862 126 11.431 116.569 C 2 107.138 2 97.449 2 76.856 L 2 51.144 C 2 30.551 2 20.862 11.431 11.431 C 20.862 2 30.551 2 51.144 2 Z" transform="matrix(1.032258065 0 0 1.032258065 -2.06451613 -2.06451613)" />
+    </clipPath>
+    <linearGradient id="glass-edge" x1="0.12" y1="0" x2="0.62" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0.94" />
+      <stop offset="0.67" stop-color="#d7edef" stop-opacity="0.52" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.9" />
+    </linearGradient>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-50" y="-50" width="228" height="228" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.9" />
+    </filter>
+    <linearGradient id="sun" x1="0.18" y1="0" x2="0.51" y2="1">
+      <stop offset="0" stop-color="#FFD89B" stop-opacity="1" />
+      <stop offset="0.3" stop-color="#FFC27F" stop-opacity="1" />
+      <stop offset="0.76" stop-color="#FFC27F" stop-opacity="1" />
+      <stop offset="1" stop-color="#F1A76D" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="distant" x1="0.3" y1="0" x2="0.58" y2="1">
+      <stop offset="0" stop-color="#B495EE" stop-opacity="1" class="air-tone-19" />
+      <stop offset="0.82" stop-color="#B495EE" stop-opacity="1" class="air-tone-20" />
+      <stop offset="1" stop-color="#9B7DCC" stop-opacity="1" class="air-tone-21" />
+    </linearGradient>
+    <linearGradient id="under" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#B495EE" stop-opacity="1" class="air-tone-23" />
+      <stop offset="0.45" stop-color="#6F4ABC" stop-opacity="1" class="air-tone-24" />
+      <stop offset="1" stop-color="#542BA5" stop-opacity="1" class="air-tone-25" />
+    </linearGradient>
+    <g id="pigment">
+      <circle cx="81" cy="51" r="28" fill="url(#sun)" />
+      <path d="M-8 110C17 99 43 78 57 77c14-1 29-18 38-19 8-1 15 10 40 16v60H-8Z" fill="url(#distant)" />
+      <path d="M-5 102c20-13 36-28 49-34 9-4 18-2 30 8 17 14 38 25 60 35v23H-5Z" fill="url(#under)" />
+    </g>
+    <path id="pane" d="M-8 89C9 80 24 65 42 52c5.4-3.9 8.3-4 14 .1 14.9 10.5 23.9 23.6 39 32.5 13 8.1 26 14.2 42 18.8v31H-8Z" />
+    <clipPath id="pane-clip">
+      <use href="#pane" />
+    </clipPath>
+    <linearGradient id="frost" x1="0.2" y1="0" x2="0.75" y2="1">
+      <stop offset="0" stop-color="#E5D8FB" stop-opacity="0.5" />
+      <stop offset="0.24" stop-color="#B495EE" stop-opacity="0.35" class="air-tone-35" />
+      <stop offset="0.45" stop-color="#6F4ABC" stop-opacity="1" class="air-tone-36" />
+      <stop offset="0.66" stop-color="#6F4ABC" stop-opacity="1" class="air-tone-37" />
+      <stop offset="1" stop-color="#B499DE" stop-opacity="0.92" class="air-tone-38" />
+    </linearGradient>
+    <linearGradient id="negative-stock" x1="0.03" y1="0" x2="0.9" y2="0.95">
+      <stop offset="0" stop-color="#ae6f4a" stop-opacity="1" />
+      <stop offset="0.31" stop-color="#945e51" stop-opacity="1" />
+      <stop offset="0.67" stop-color="#734a56" stop-opacity="1" />
+      <stop offset="1" stop-color="#543c59" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="exposure-sky" x1="0.15" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#fff2d9" stop-opacity="1" />
+      <stop offset="0.48" stop-color="#ffe5c3" stop-opacity="1" />
+      <stop offset="1" stop-color="#eac6bc" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="aperture-edge" x1="0.04" y1="0.05" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#7a4b4c" stop-opacity="0.6" />
+      <stop offset="0.55" stop-color="#ffe9c7" stop-opacity="0.63" />
+      <stop offset="1" stop-color="#c2a5bd" stop-opacity="0.72" />
+    </linearGradient>
+    <clipPath id="film-window">
+      <path d="M19.95 34.25H108.05Q108.6 34.25 108.6 34.8V93.2Q108.6 93.75 108.05 93.75H19.95Q19.4 93.75 19.4 93.2V34.8Q19.4 34.25 19.95 34.25Z" fill="white" />
+    </clipPath>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        .air-tone-19 { stop-color: #C4A3F0; }
+        .air-tone-20 { stop-color: #C4A3F0; }
+        .air-tone-21 { stop-color: #9C66D9; }
+        .air-tone-23 { stop-color: #C4A3F0; }
+        .air-tone-24 { stop-color: #B090EA; }
+        .air-tone-25 { stop-color: #7045B3; }
+        .air-tone-35 { stop-color: #C4A3F0; }
+        .air-tone-36 { stop-color: #B090EA; }
+        .air-tone-37 { stop-color: #B090EA; }
+        .air-tone-38 { stop-color: #D5BEF0; }
+        .air-tone-56 { fill: #232830; }
+        .air-tone-57 { stroke: #363D48; }
+        .air-tone-71 { fill: #C4A3F0; }
+        .air-tone-76 { stroke: #7045B3; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#tile-clip)">
+    <g id="field">
+      <rect width="128" height="128" fill="#F0F2F6" class="air-icon-field air-tone-56" />
+      <path d="M 51.144 2 L 76.856 2 C 97.449 2 107.138 2 116.569 11.431 C 126 20.862 126 30.551 126 51.144 L 126 76.856 C 126 97.449 126 107.138 116.569 116.569 C 107.138 126 97.449 126 76.856 126 L 51.144 126 C 30.551 126 20.862 126 11.431 116.569 C 2 107.138 2 97.449 2 76.856 L 2 51.144 C 2 30.551 2 20.862 11.431 11.431 C 20.862 2 30.551 2 51.144 2 Z" transform="matrix(1.032258065 0 0 1.032258065 -2.06451613 -2.06451613)" class="air-icon-contour air-tone-57" fill="none" stroke="#E1E5EB" stroke-width="1.65" />
+    </g>
+    <g id="motif">
+      <g id="perforated-film-stock" transform="rotate(-4 64 64)">
+        <path d="M18.25 23.6H109.75Q111 23.6 111 24.85V103.15Q111 104.4 109.75 104.4H18.25Q17 104.4 17 103.15V24.85Q17 23.6 18.25 23.6ZM25.18 26.7H31.22Q31.9 26.7 31.9 27.38V30.42Q31.9 31.1 31.22 31.1H25.18Q24.5 31.1 24.5 30.42V27.38Q24.5 26.7 25.18 26.7ZM25.18 96.9H31.22Q31.9 96.9 31.9 97.58V100.62Q31.9 101.3 31.22 101.3H25.18Q24.5 101.3 24.5 100.62V97.58Q24.5 96.9 25.18 96.9ZM43.08 26.7H49.12Q49.8 26.7 49.8 27.38V30.42Q49.8 31.1 49.12 31.1H43.08Q42.4 31.1 42.4 30.42V27.38Q42.4 26.7 43.08 26.7ZM43.08 96.9H49.12Q49.8 96.9 49.8 97.58V100.62Q49.8 101.3 49.12 101.3H43.08Q42.4 101.3 42.4 100.62V97.58Q42.4 96.9 43.08 96.9ZM60.98 26.7H67.02Q67.7 26.7 67.7 27.38V30.42Q67.7 31.1 67.02 31.1H60.98Q60.3 31.1 60.3 30.42V27.38Q60.3 26.7 60.98 26.7ZM60.98 96.9H67.02Q67.7 96.9 67.7 97.58V100.62Q67.7 101.3 67.02 101.3H60.98Q60.3 101.3 60.3 100.62V97.58Q60.3 96.9 60.98 96.9ZM78.88 26.7H84.92Q85.6 26.7 85.6 27.38V30.42Q85.6 31.1 84.92 31.1H78.88Q78.2 31.1 78.2 30.42V27.38Q78.2 26.7 78.88 26.7ZM78.88 96.9H84.92Q85.6 96.9 85.6 97.58V100.62Q85.6 101.3 84.92 101.3H78.88Q78.2 101.3 78.2 100.62V97.58Q78.2 96.9 78.88 96.9ZM96.78 26.7H102.82Q103.5 26.7 103.5 27.38V30.42Q103.5 31.1 102.82 31.1H96.78Q96.1 31.1 96.1 30.42V27.38Q96.1 26.7 96.78 26.7ZM96.78 96.9H102.82Q103.5 96.9 103.5 97.58V100.62Q103.5 101.3 102.82 101.3H96.78Q96.1 101.3 96.1 100.62V97.58Q96.1 96.9 96.78 96.9Z" fill="url(#negative-stock)" fill-rule="evenodd" />
+        <path d="M18.5 23.95H109.5" fill="none" stroke="#f5ce9e" stroke-width=".6" stroke-opacity=".66" stroke-linecap="round" />
+        <path d="M18.5 104.05H109.5" fill="none" stroke="#422e47" stroke-width=".55" stroke-opacity=".50" stroke-linecap="round" />
+      </g>
+      <g id="mountain-exposure" transform="rotate(-4 64 64)">
+        <g clip-path="url(#film-window)">
+          <path d="M19.95 34.25H108.05Q108.6 34.25 108.6 34.8V93.2Q108.6 93.75 108.05 93.75H19.95Q19.4 93.75 19.4 93.2V34.8Q19.4 34.25 19.95 34.25Z" fill="url(#exposure-sky)" />
+          <g transform="matrix(.68 0 0 .68 20.48 24.2)">
+            <use href="#pigment" />
+          </g>
+        </g>
+      </g>
+      <g id="frosted-foreground" transform="rotate(-4 64 64)">
+        <g clip-path="url(#film-window)">
+          <g transform="matrix(.68 0 0 .68 20.48 24.2)">
+            <use href="#pane" fill="#B495EE" class="air-tone-71" />
+            <g clip-path="url(#pane-clip)">
+              <g transform="translate(1.25 1.8)" opacity="0.91" filter="url(#soft)">
+                <use href="#pigment" />
+              </g>
+            </g>
+            <use href="#pane" fill="url(#frost)" />
+            <use href="#pane" fill="none" stroke="#542BA5" stroke-opacity=".38" stroke-width="1.45" stroke-linejoin="round" class="air-tone-76" />
+            <use href="#pane" fill="none" stroke="url(#glass-edge)" stroke-width=".87" stroke-linejoin="round" />
+          </g>
+        </g>
+      </g>
+      <g id="aperture-keyline" transform="rotate(-4 64 64)">
+        <path d="M19.95 34.25H108.05Q108.6 34.25 108.6 34.8V93.2Q108.6 93.75 108.05 93.75H19.95Q19.4 93.75 19.4 93.2V34.8Q19.4 34.25 19.95 34.25Z" fill="none" stroke="url(#aperture-edge)" stroke-width=".7" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128">
+  <title>Frosted foreground ridge</title>
+  <defs>
+    <clipPath id="film-window">
+      <path d="M19.95 34.25H108.05Q108.6 34.25 108.6 34.8V93.2Q108.6 93.75 108.05 93.75H19.95Q19.4 93.75 19.4 93.2V34.8Q19.4 34.25 19.95 34.25Z" fill="white" />
+    </clipPath>
+    <linearGradient id="material-pigment" x1="0.2" y1="0" x2="0.32" y2="1">
+      <stop offset="0" stop-color="#ccbaee" stop-opacity="0.7" />
+      <stop offset="0.28" stop-color="#B090EA" stop-opacity="0.8" />
+      <stop offset="0.44" stop-color="#B090EA" stop-opacity="1" />
+      <stop offset="0.76" stop-color="#B090EA" stop-opacity="1" />
+      <stop offset="1" stop-color="#bba6ed" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-4 64 64)">
+    <g clip-path="url(#film-window)">
+      <g transform="matrix(.68 0 0 .68 20.48 24.2)">
+        <path id="pane" d="M-8 89C9 80 24 65 42 52c5.4-3.9 8.3-4 14 .1 14.9 10.5 23.9 23.6 39 32.5 13 8.1 26 14.2 42 18.8v31H-8Z" fill="url(#material-pigment)" />
+      </g>
+    </g>
+  </g>
+</svg>

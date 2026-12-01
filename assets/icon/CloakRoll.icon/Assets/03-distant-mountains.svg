@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128">
+  <title>Distant mountains</title>
+  <defs>
+    <clipPath id="film-window">
+      <path d="M19.95 34.25H108.05Q108.6 34.25 108.6 34.8V93.2Q108.6 93.75 108.05 93.75H19.95Q19.4 93.75 19.4 93.2V34.8Q19.4 34.25 19.95 34.25Z" fill="white" />
+    </clipPath>
+  </defs>
+  <g transform="rotate(-4 64 64)">
+    <g clip-path="url(#film-window)">
+      <g transform="matrix(.68 0 0 .68 20.48 24.2)">
+        <path d="M-8 110C17 99 43 78 57 77c14-1 29-18 38-19 8-1 15 10 40 16v60H-8Z" fill="#B495EE" />
+      </g>
+    </g>
+  </g>
+</svg>

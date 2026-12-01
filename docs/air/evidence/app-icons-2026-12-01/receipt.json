@@ -1,0 +1,70 @@
+{
+  "reviewed": "2026-12-01",
+  "scope": "Product icon, public website, social and sample-window artwork",
+  "website": {
+    "engines": [
+      "chromium",
+      "webkit"
+    ],
+    "routes": [
+      "/",
+      "/404.html",
+      "/privacy/"
+    ],
+    "viewportWidths": [
+      390,
+      820,
+      1280,
+      1600
+    ],
+    "appearances": [
+      "light",
+      "dark"
+    ],
+    "cases": 48,
+    "markSizeCSSPixels": 36,
+    "liveThemeSwitchVerified": true
+  },
+  "social": {
+    "size": [
+      1200,
+      630
+    ],
+    "logoPixelsCompared": [
+      36,
+      36
+    ],
+    "maximumChannelDifferenceFromSource": 0
+  },
+  "native": {
+    "designGeneration": 27,
+    "appearances": [
+      "Default",
+      "Dark",
+      "ClearLight",
+      "ClearDark",
+      "TintedLight",
+      "TintedDark"
+    ],
+    "checkedWindows": [
+      "sidebar",
+      "About"
+    ],
+    "windowAppearances": [
+      "light",
+      "dark"
+    ],
+    "syntheticWindowScreenshotSize": [
+      2200,
+      1480
+    ],
+    "configurations": [
+      "Debug",
+      "Release"
+    ],
+    "iconName": "CloakRoll",
+    "icnsBytes": 61854,
+    "coreTests": 84,
+    "hostedTests": 246
+  }
+}

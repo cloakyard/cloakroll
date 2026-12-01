@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128">
+  <title>Exposure keyline</title>
+  <defs>
+    <linearGradient id="aperture-edge" x1="0.04" y1="0.05" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#7a4b4c" stop-opacity="0.6" />
+      <stop offset="0.55" stop-color="#ffe9c7" stop-opacity="0.63" />
+      <stop offset="1" stop-color="#c2a5bd" stop-opacity="0.72" />
+    </linearGradient>
+  </defs>
+  <g id="aperture-keyline" transform="rotate(-4 64 64)">
+    <path d="M19.95 34.25H108.05Q108.6 34.25 108.6 34.8V93.2Q108.6 93.75 108.05 93.75H19.95Q19.4 93.75 19.4 93.2V34.8Q19.4 34.25 19.95 34.25Z" fill="none" stroke="url(#aperture-edge)" stroke-width=".7" />
+  </g>
+</svg>

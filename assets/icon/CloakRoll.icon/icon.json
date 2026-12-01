@@ -1,62 +1,117 @@
 {
-  "fill": {
-    "solid": "extended-srgb:1.00000,0.97647,0.94902,1.00000"
-  },
   "groups": [
     {
       "layers": [
         {
-          "image-name": "06-ridge.svg",
-          "name": "Mountain ridge",
-          "fill-specializations": [
-            {
-              "appearance": "dark",
-              "value": {
-                "solid": "extended-srgb:0.44,0.27,0.70,1.00000"
-              }
-            }
-          ]
-        },
-        {
-          "image-name": "05-near.svg",
-          "name": "Near mountain",
-          "fill-specializations": [
-            {
-              "appearance": "dark",
-              "value": {
-                "solid": "extended-srgb:0.61,0.40,0.85,1.00000"
-              }
-            }
-          ]
-        },
-        {
-          "image-name": "04-far.svg",
-          "name": "Distant mountain",
-          "fill-specializations": [
-            {
-              "appearance": "dark",
-              "value": {
-                "solid": "extended-srgb:0.77,0.64,0.94,1.00000"
-              }
-            }
-          ]
-        },
-        {
-          "image-name": "03-sun.svg",
-          "name": "Sun"
+          "name": "Exposure keyline",
+          "image-name": "06-exposure-keyline.svg"
         }
       ],
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      },
       "shadow": {
         "kind": "neutral",
-        "opacity": 0.25
-      },
+        "opacity": 0
+      }
+    },
+    {
+      "layers": [
+        {
+          "name": "Frosted foreground ridge",
+          "image-name-specializations": [
+            {
+              "value": "05-frosted-foreground-ridge.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "05-frosted-foreground-ridge-dark.svg"
+            }
+          ]
+        }
+      ],
       "translucency": {
         "enabled": true,
-        "value": 0.15
+        "value": 0.41
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.035
+      },
+      "blur-material": 0.33
+    },
+    {
+      "layers": [
+        {
+          "name": "Nearby mountains",
+          "image-name-specializations": [
+            {
+              "value": "04-nearby-mountains.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "04-nearby-mountains-dark.svg"
+            }
+          ]
+        },
+        {
+          "name": "Distant mountains",
+          "image-name-specializations": [
+            {
+              "value": "03-distant-mountains.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "03-distant-mountains-dark.svg"
+            }
+          ],
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.76862745,0.63921569,0.94117647,1.00000000"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Apricot sun",
+          "image-name": "02-apricot-sun.svg"
+        },
+        {
+          "name": "Exposure sky",
+          "image-name": "01-exposure-sky.svg"
+        },
+        {
+          "name": "Perforated 35 mm film stock",
+          "image-name": "00-perforated-35-mm-film-stock.svg"
+        }
+      ],
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
       }
     }
   ],
   "supported-platforms": {
     "squares": "shared"
-  }
+  },
+  "fill-specializations": [
+    {
+      "value": {
+        "solid": "extended-srgb:0.94117647,0.94901961,0.96470588,1.00000000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "solid": "extended-srgb:0.13725490,0.15686275,0.18823529,1.00000000"
+      }
+    }
+  ]
 }

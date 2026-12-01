@@ -50,7 +50,7 @@ Inspect phone, tablet, laptop and desktop in both themes, including privacy/reco
 
 Read the complete portable [DESIGN.md](DESIGN.md) before visible changes. The pinned `src/styles/air.css` owns shared tokens, controls and page geometry; `src/styles/global.css` owns product composition. Product colours stay in artwork.
 
-`scripts/sync-assets.mjs` copies the native app icon and synthetic library screenshots from the repository sources. Do not use a site-only sparse checkout. Edit source assets, then rebuild. Generated public copies are not the source of truth. Screenshot content is illustrative; it contains no personal media.
+`scripts/sync-assets.mjs` copies the rendered social card and synthetic library screenshots from the repository sources. Do not use a site-only sparse checkout. Edit source assets, then rebuild. The web icon vectors in `public/` are the editable sources for the circular marks and square launcher. Screenshot content is illustrative; it contains no personal media.
 
 The [surface inventory](../../docs/air/surfaces.json) and dated audits record actual verification separately from the design reference.
 
