@@ -56,7 +56,7 @@ private struct LicensesView: View {
                     Text("Open-Source Licenses").font(.title2.weight(.semibold))
                     Text("CloakRoll").font(.headline)
                     Text(license("LICENSE"))
-                    Text("GRDB 7.12.0").font(.headline)
+                    Text("GRDB 7.12.1").font(.headline)
                     Text(license("ThirdPartyNotices/GRDB.txt"))
                     Text("Sparkle 2.10.1").font(.headline)
                     Text(license("ThirdPartyNotices/Sparkle.txt"))

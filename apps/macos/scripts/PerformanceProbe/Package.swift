@@ -6,7 +6,7 @@ let package = Package(
     platforms: [.macOS("26.0")],
     dependencies: [
         .package(path: "../../Packages/CloakRollCore"),
-        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.0")
+        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.1")
     ],
     targets: [
         .executableTarget(name: "ScaleProbe", dependencies: [

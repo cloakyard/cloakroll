@@ -13,7 +13,7 @@ let package = Package(
         .library(name: "BackupPersistence", targets: ["BackupPersistence"])
     ],
     dependencies: [
-        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.0")
+        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.1")
     ],
     targets: [
         .target(name: "MediaModels", swiftSettings: [.swiftLanguageMode(.v6)]),
