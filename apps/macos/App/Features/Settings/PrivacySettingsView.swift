@@ -4,6 +4,17 @@ struct PrivacySettingsView: View {
     var body: some View {
         Form {
             Section {
+                HStack(spacing: 14) {
+                    Image(systemName: "lock.shield.fill")
+                        .font(.system(size: 38)).symbolRenderingMode(.hierarchical)
+                        .foregroundStyle(.tint).accessibilityHidden(true)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Privacy Policy").font(.title2.bold()).accessibilityAddTraits(.isHeader)
+                        Text("Updated 17 November 2026").font(.callout).foregroundStyle(.secondary)
+                    }
+                }
+            }
+            Section {
                 Label("Local processing", systemImage: "internaldrive")
                 Label("No accounts, advertising, analytics or telemetry", systemImage: "lock.shield")
                 Label("Your iPhone originals stay unchanged", systemImage: "photo.on.rectangle")
@@ -43,7 +54,7 @@ struct PrivacySettingsView: View {
                     SettingsLinkRow(title: "Read the Full Privacy Policy", symbol: "doc.text", destination: url)
                 }
             } footer: {
-                Text("Policy updated 17 November 2026. External links open in your browser only when you choose them. "
+                Text("External links open in your browser only when you choose them. "
                      + "CloakRoll does not upload diagnostics.")
             }
         }
