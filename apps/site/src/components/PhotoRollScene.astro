@@ -1,19 +1,11 @@
 ---
 interface Props {
-  scene: 'mountains' | 'coast' | 'flowers' | 'city' | 'forest';
+  scene: 'coast' | 'flowers' | 'city' | 'forest';
 }
 const { scene } = Astro.props;
 ---
 <svg viewBox="0 0 100 124" width="100" height="124" focusable="false" data-scene={scene}>
-  {scene === 'mountains' && <>
-    <rect width="100" height="124" fill="#ded6f0"/>
-    <circle cx="72" cy="27" r="12" fill="#f4ce86"/>
-    <path d="M0 77 30 42 58 76 80 55 100 77V124H0Z" fill="#b6a0d1"/>
-    <path d="M0 92 45 53 85 100 100 88V124H0Z" fill="#79689b"/>
-    <path d="M0 106Q30 83 60 109T100 103V124H0Z" fill="#564b79"/>
-  </>}
   {scene === 'coast' && <>
-    <rect width="100" height="124" fill="#dce9e5"/>
     <path d="M8 28H38Q37 21 30 22Q24 11 17 22Q9 21 8 28Z" fill="#f5f4e9"/>
     <path d="M0 48Q28 44 52 48T100 47V124H0Z" fill="#8dbbb8"/>
     <path d="M0 70Q26 81 35 101T72 124H0Z" fill="#f0dfbd"/>
@@ -24,7 +16,6 @@ const { scene } = Astro.props;
     <path d="M57 79H76M70 92H91M9 54H28" stroke="#bfe0d7" stroke-width="2" stroke-linecap="round"/>
   </>}
   {scene === 'flowers' && <>
-    <rect width="100" height="124" fill="#efe1d6"/>
     <path d="M0 111Q45 98 100 110V124H0Z" fill="#dec8b7"/>
     <path d="M56 124Q43 90 48 52M49 103Q64 82 72 77" fill="none" stroke="#648775" stroke-width="3"/>
     <path d="M48 97Q23 96 25 77Q45 76 48 97ZM53 99Q76 104 84 88Q66 79 53 99Z" fill="#8fa28a"/>
@@ -39,7 +30,6 @@ const { scene } = Astro.props;
     <circle cx="73" cy="76" r="4" fill="#f7e4b4"/>
   </>}
   {scene === 'city' && <>
-    <rect width="100" height="124" fill="#d5dced"/>
     <path d="M77 15A12 12 0 1 0 89 29A12 12 0 0 1 77 15Z" fill="#f5dfb2"/>
     <path d="M0 81H8V57H23V68H39V48H53V76H69V55H85V70H100V124H0Z" fill="#a4b1c9"/>
     <path d="M0 94H13V73H35V124H0Z" fill="#6c819d"/>
@@ -50,7 +40,6 @@ const { scene } = Astro.props;
     <path d="M0 117H100V124H0Z" fill="#445b77"/>
   </>}
   {scene === 'forest' && <>
-    <rect width="100" height="124" fill="#dce5d6"/>
     <circle cx="65" cy="28" r="13" fill="#f1db9d"/>
     <path d="M0 70Q28 43 58 65T100 59V124H0Z" fill="#b1c5ab"/>
     <path d="M0 98Q44 71 100 92V124H0Z" fill="#7b9b81"/>

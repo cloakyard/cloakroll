@@ -2,25 +2,30 @@
 import "../../../../docs/air/landing-reveal.css";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
+import GlassPigment from '../components/GlassPigment.astro';
 import Footer from '../components/Footer.astro';
 import Icon from '../components/Icon.astro';
 import PhotoRoll from '../components/PhotoRoll.astro';
+import LivePair from '../components/LivePair.astro';
 import { site } from '../data/site';
 const releases = `${site.repo}/releases/tag/v0.1.0-beta.20261201.1`;
 ---
 <BaseLayout>
   <Header />
   <main id="main" tabindex="-1">
+    <GlassPigment />
     <section class="hero frame" aria-labelledby="hero-title">
-      <p class="eyebrow">An iPhone photo backup app, at home on your Mac.</p>
-      <h1 id="hero-title">Your memories.<span>In your hands.</span></h1>
-      <p class="hero-lead">Bring your original photos and videos from iPhone to Mac.<br class="wide-break" /> A cable, a folder, and a little peace of mind.</p>
-      <PhotoRoll />
-      <div class="hero-actions">
-        <a class="air-button air-button--primary" href="#download"><Icon name="download" size={18} />Download CloakRoll</a>
-        <a class="air-button air-button--quiet" href="#product">Explore features <Icon name="arrow" size={16} /></a>
+      <div class="hero-copy">
+        <p class="eyebrow">An iPhone photo backup app, at home on your Mac.</p>
+        <h1 id="hero-title">Your memories.<span>In your hands.</span></h1>
+        <p class="hero-lead">Bring your original photos and videos from iPhone to Mac.<br class="wide-break" /> A cable, a folder, and a little peace of mind.</p>
+        <div class="hero-actions">
+          <a class="air-button air-button--primary" href="#download"><Icon name="download" size={18} />Download CloakRoll</a>
+          <a class="air-button air-button--quiet" href="#product">Explore features <Icon name="arrow" size={16} /></a>
+        </div>
+        <p class="availability">macOS 26 or later · Apple silicon only<span>Free · Open source · Beta</span></p>
       </div>
-      <p class="availability">macOS 26 or later · Apple silicon only<span>Free · Open source · Beta</span></p>
+      <PhotoRoll />
     </section>
     <section id="product" class="section frame" tabindex="-1" aria-labelledby="product-title">
       <div class="section-intro" data-air-reveal=""><span class="air-reveal-veil" aria-hidden="true"></span>
@@ -36,7 +41,7 @@ const releases = `${site.repo}/releases/tag/v0.1.0-beta.20261201.1`;
         <figcaption>CloakRoll on macOS. Sample library shown; your photos stay on your devices.</figcaption>
       </figure>
       <div class="features">
-        <article data-air-reveal=""><span class="air-reveal-veil" aria-hidden="true"></span><p class="eyebrow">Original by default</p><h3>All the pieces, together.</h3><p>Live Photos retain their still image and motion file. Back up the original bytes without converting files or deleting anything from your iPhone.</p></article>
+        <article id="live-photo" tabindex="-1" aria-labelledby="live-photo-title" data-air-reveal=""><span class="air-reveal-veil" aria-hidden="true"></span><div><p class="eyebrow">Original by default</p><h3 id="live-photo-title">All the pieces, together.</h3><p>Live Photos retain their still image and motion file. Back up the original bytes without converting files or deleting anything from your iPhone.</p></div><LivePair /></article>
         <article data-air-reveal=""><span class="air-reveal-veil" aria-hidden="true"></span><p class="eyebrow">Ready for next time</p><h3>Only what is missing.</h3><p>Saved originals are checked before reuse. Return to a backup, reconnect after an interruption, and continue with the files still needed.</p></article>
         <article data-air-reveal=""><span class="air-reveal-veil" aria-hidden="true"></span><p class="eyebrow">A folder of your own</p><h3>Organised your way.</h3><p>Keep photos and videos together in one folder per iPhone, or group them by year and month. Each iPhone remembers its own destination.</p></article>
       </div>
@@ -76,6 +81,30 @@ const releases = `${site.repo}/releases/tag/v0.1.0-beta.20261201.1`;
 
 <script>
   import { mountLandingReveals } from "../../../../docs/air/landing-reveal.mjs";
-  const main = document.getElementById("main");
-  if (main) mountLandingReveals(main);
+  const main = document.getElementById('main');
+  if (main && mountLandingReveals(main, { followReadingLine: true })) {
+    const proof = main.querySelector<SVGSVGElement>('.live-pair');
+    const artwork = main.querySelector<HTMLElement>('.air-artwork');
+    // A deep link sees the finished proof. Only a reader approaching from
+    // above sees the pieces settle; passing the scene retires its timeline.
+    if (proof && artwork && !location.hash && proof.getBoundingClientRect().top >= innerHeight &&
+        CSS.supports('animation-timeline', 'view()')) {
+      const finish = () => {
+        proof.removeAttribute('data-align');
+        arrival.disconnect();
+        preferences.disconnect();
+      };
+      const arrival = new IntersectionObserver(([entry]) => {
+        if (entry.intersectionRatio >= .94 || entry.boundingClientRect.bottom <= 0) finish();
+      }, { threshold: [0, .94] });
+      const respectPreference = () => {
+        if (['reduced','forced','save-data','constrained','unsupported','static'].includes(artwork.dataset.artState ?? '')) finish();
+      };
+      const preferences = new MutationObserver(respectPreference);
+      proof.setAttribute('data-align', '');
+      arrival.observe(proof);
+      preferences.observe(artwork, { attributes: true, attributeFilter: ['data-art-state'] });
+      respectPreference();
+    }
+  }
 </script>

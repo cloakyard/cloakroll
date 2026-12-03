@@ -1,0 +1,29 @@
+---
+import PhotoRollScene from './PhotoRollScene.astro';
+type Scene = 'mountains' | 'coast' | 'flowers' | 'city' | 'forest';
+interface Props { scene: Scene; x?: number; y?: number; width?: number; height?: number; shift?: number; flip?: boolean; }
+const { scene, x = 0, y = 0, width = 108, height = 145, shift = 0, flip = false } = Astro.props;
+---
+<svg class="film-cell" {x} {y} {width} {height} viewBox="0 0 108 145" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <!-- Alternating the cast stock joins its curved rails into one continuous strip.
+       The image engraved between them follows the same tilt and stays right-reading. -->
+  <g transform={flip ? 'translate(108 0) scale(-1 1)' : undefined}>
+    <svg width="108" height="145" viewBox="0 0 112 169" preserveAspectRatio="none">
+      <image class="film-stock" href="/glass/film.webp" width="185" height="381" transform="matrix(0 1 -1 0 226 -5)" />
+    </svg>
+    <path d="M1 22C39 14 72 1 107 1" fill="none" stroke="url(#roll-edge)" stroke-width="1.8" />
+  </g>
+  <g transform={flip ? 'matrix(1 .19 0 1 0 0)' : 'matrix(1 -.19 0 1 0 21)'}>
+    <svg x="6" y="25" width="96" height="86" viewBox={`${shift} 0 100 124`} preserveAspectRatio="none">
+      {scene === 'mountains'
+        ? <image data-scene="mountains" href="/glass/exposure.svg" x={-2} width="108" height="124" preserveAspectRatio="none" />
+        : <g class="film-engraving"><PhotoRollScene {scene} /></g>}
+      <rect x={shift} width="100" height="124" rx="3" fill="url(#roll-reflection)" />
+    </svg>
+  </g>
+</svg>
+<style>
+  .film-stock, .film-engraving { filter: url(#roll-glass); }
+  .film-engraving { opacity: .77; }
+  @media (forced-colors: active) { .film-stock, .film-engraving { filter: grayscale(1); } }
+</style>

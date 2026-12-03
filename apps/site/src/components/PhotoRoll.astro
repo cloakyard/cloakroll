@@ -1,15 +1,11 @@
 ---
-import PhotoRollScene from './PhotoRollScene.astro';
+import FilmCell from './FilmCell.astro';
 
 const scenes = ['mountains', 'coast', 'flowers', 'city', 'forest'] as const;
 ---
 <div class="roll-artwork air-artwork">
   <div class="roll-strip" aria-hidden="true">
-    {scenes.map((scene, i) => <div class="roll-frame" style={`--frame-index:${i}`}>
-      <div class="perforations"><i/><i/><i/><i/></div>
-      <PhotoRollScene scene={scene}/>
-      <div class="perforations"><i/><i/><i/><i/></div>
-    </div>)}
+    {scenes.map((scene, index) => <div class="roll-frame"><FilmCell {scene} flip={index % 2 === 1} /></div>)}
   </div>
   <button class="air-artwork-replay" type="button" aria-label="Replay CloakRoll animation" hidden />
 </div>
