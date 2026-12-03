@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harbor bird gliding</title>
+  <path d="M0 0h100v100H0z" fill="#8d9596"/><path d="M0 55Q33 53 62 55t38-1v46H0z" fill="#6e787a"/>
+  <path d="M0 65q20-3 39-1m17 3 40-2M2 83l23-1m33 4 33-2" fill="none" stroke="#c3cac9" stroke-width="2" stroke-opacity=".68"/>
+  <path d="m0 79 35-4 9 3-4 3-40 5Z" fill="#dce0dd"/><path d="m0 85 41-5v5L0 91Zm26-1 6-1v16h-6Z" fill="#454b4c"/>
+  <g transform="translate(63 35) scale(.92)">
+    <path d="M-19 1Q-5 1 4-9Q10-15 14-10l1 2 8 1-9 4Q6 4-5 4l-19 5Z" fill="#cba077" stroke="#675e54" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M-6 2Q-14-1-39-18Q-18-18-4-10l7 4Q17-13 36-12Q23-3 7 1Z" fill="#e8c99d" stroke="#847361" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M-8-2Q-1-4 5-8" fill="none" stroke="#f3e2c6" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+</svg>

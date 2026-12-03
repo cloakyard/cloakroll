@@ -5,16 +5,11 @@
     "linkedFiles": 1
   },
   "current": {
-    "htmlGzipBytes": 9285,
+    "htmlGzipBytes": 9334,
     "linkedJsCssGzipBytes": 12515,
     "linkedFiles": 2
   },
   "glassAssets": {
-    "exposure.svg": {
-      "bytes": 8465,
-      "sha256": "62e82de2b69eb89f0ceb0d6780a4e0b080c9f77a38eab868afac7dd40fd464e1",
-      "brotliOrGzipApplies": true
-    },
     "film.webp": {
       "bytes": 31634,
       "sha256": "d8ea7c118234b229ef85b2f65e0ff2d46c5ab34c549ac497ce0f8864718202a7",
@@ -24,12 +19,49 @@
       "bytes": 11922,
       "sha256": "d6103dceaeee3560dcb8e6d0b6e0674adb5c8922b75948aea4f5bd1feb7ba8fb",
       "brotliOrGzipApplies": false
+    },
+    "harbor-gliding.svg": {
+      "bytes": 922,
+      "sha256": "7d5ffdbbc2a9883122c9203c4cbe6dbb898dec7e9a51a284978c4a692a7ebcdb",
+      "brotliOrGzipApplies": true
+    },
+    "harbor-lifting.svg": {
+      "bytes": 934,
+      "sha256": "6f72db27612a03829d9d3a17fc78deda8c50c57df34f1d1ed18420654208145b",
+      "brotliOrGzipApplies": true
+    },
+    "harbor-perched.svg": {
+      "bytes": 1003,
+      "sha256": "ed7aff6452ec25a3e6aafaedbff44d09297b7cc4b5107bea1ff2e83ad7d01d1a",
+      "brotliOrGzipApplies": true
+    }
+  },
+  "phoneArtNeutrality": {
+    "light-hero": {
+      "visiblePixels": 27929,
+      "neutralPercent": 98.78,
+      "distinctColorPercent": 1.03
+    },
+    "light-chapter": {
+      "visiblePixels": 36030,
+      "neutralPercent": 97.67,
+      "distinctColorPercent": 2.05
+    },
+    "dark-hero": {
+      "visiblePixels": 28545,
+      "neutralPercent": 98.81,
+      "distinctColorPercent": 1.01
+    },
+    "dark-chapter": {
+      "visiblePixels": 41383,
+      "neutralPercent": 97.96,
+      "distinctColorPercent": 1.79
     }
   },
   "social": {
-    "bytes": 108753,
-    "sha256": "75450c806d7c8cafd7b39fc3155b503ad0b31b20083c129147de4ed70e9d1aa1",
-    "revision": "/og.png?v=75450c806d7c"
+    "bytes": 99035,
+    "sha256": "ca3a33b086fb92e192308238e8ef576ce54a4a599cdd204b49a7fb747c6d989b",
+    "revision": "/og.png?v=ca3a33b086fb"
   },
   "chapter": {
     "chromium": {
@@ -455,7 +487,7 @@
             {
               "fraction": 0.82,
               "still": 0,
-              "move": 2.0648,
+              "move": 2.15061,
               "armed": true
             },
             {

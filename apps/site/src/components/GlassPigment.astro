@@ -7,7 +7,7 @@ const toneCurve = '0 .08 .14 .2 .27 .34 .41 .5 .575 .74 .985';
     <linearGradient id="roll-edge" x1="0" x2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="white" stop-opacity=".28" />
       <stop offset=".40" stop-color="white" stop-opacity=".85" />
-      <stop offset="1" stop-color="white" stop-opacity=".15" />
+      <stop offset="1" stop-color="#ae9ab9" stop-opacity=".76" />
     </linearGradient>
     <linearGradient id="roll-reflection" x1="0%" y1="0%" x2="70%" y2="90%">
       <stop stop-color="white" stop-opacity=".49" />
@@ -20,7 +20,7 @@ const toneCurve = '0 .08 .14 .2 .27 .34 .41 .5 .575 .74 .985';
       <feComponentTransfer result="engraving">
         <feFuncR type="table" tableValues={toneCurve} /><feFuncG type="table" tableValues={toneCurve} /><feFuncB type="table" tableValues={toneCurve} />
       </feComponentTransfer>
-      <feFlood flood-color="light-dark(#6f4abc, #b090ea)" result="pigment" />
+      <feFlood flood-color="light-dark(#939397, #a7a7ab)" result="pigment" />
       <feBlend in="engraving" in2="pigment" mode="hard-light" />
       <feComposite in2="SourceAlpha" operator="in" />
     </filter>

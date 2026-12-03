@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harbor bird perched</title>
+  <path d="M0 0h100v100H0z" fill="#8d9596"/><path d="M0 55Q33 53 62 55t38-1v46H0z" fill="#6e787a"/>
+  <path d="M0 65q20-3 39-1m17 3 40-2M2 83l23-1m33 4 33-2" fill="none" stroke="#c3cac9" stroke-width="2" stroke-opacity=".68"/>
+  <path d="m0 79 35-4 9 3-4 3-40 5Z" fill="#dce0dd"/><path d="m0 85 41-5v5L0 91Zm26-1 6-1v16h-6Z" fill="#454b4c"/>
+  <g transform="translate(37 67) scale(.85)">
+    <path d="M-5 5v5m6-7 2 5" fill="none" stroke="#484849" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-15 0Q-10-11-2-14Q5-17 8-12l1 3 7 2-7 3Q7 5-9 6l-13 1 7-7Z" fill="#cba077" stroke="#675e54" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M-14 0q3-11 16-11Q-1-3-13 3Z" fill="#e8c99d" stroke="#847361" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M-8-2Q-1-4 5-8" fill="none" stroke="#f3e2c6" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+</svg>

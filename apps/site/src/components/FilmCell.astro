@@ -1,8 +1,8 @@
 ---
 import PhotoRollScene from './PhotoRollScene.astro';
-type Scene = 'mountains' | 'coast' | 'flowers' | 'city' | 'forest';
-interface Props { scene: Scene; x?: number; y?: number; width?: number; height?: number; shift?: number; flip?: boolean; }
-const { scene, x = 0, y = 0, width = 108, height = 145, shift = 0, flip = false } = Astro.props;
+type Scene = 'harbor' | 'coast' | 'flowers' | 'city' | 'forest';
+interface Props { scene: Scene; x?: number; y?: number; width?: number; height?: number; moment?: 'perched' | 'lifting' | 'gliding'; flip?: boolean; }
+const { scene, x = 0, y = 0, width = 108, height = 145, moment = 'lifting', flip = false } = Astro.props;
 ---
 <svg class="film-cell" {x} {y} {width} {height} viewBox="0 0 108 145" preserveAspectRatio="none" aria-hidden="true" focusable="false">
   <!-- Alternating the cast stock joins its curved rails into one continuous strip.
@@ -14,11 +14,11 @@ const { scene, x = 0, y = 0, width = 108, height = 145, shift = 0, flip = false 
     <path d="M1 22C39 14 72 1 107 1" fill="none" stroke="url(#roll-edge)" stroke-width="1.8" />
   </g>
   <g transform={flip ? 'matrix(1 .19 0 1 0 0)' : 'matrix(1 -.19 0 1 0 21)'}>
-    <svg x="6" y="25" width="96" height="86" viewBox={`${shift} 0 100 124`} preserveAspectRatio="none">
-      {scene === 'mountains'
-        ? <image data-scene="mountains" href="/glass/exposure.svg" x={-2} width="108" height="124" preserveAspectRatio="none" />
+    <svg x="6" y="25" width="96" height="86" viewBox="0 0 100 124" preserveAspectRatio="none">
+      {scene === 'harbor'
+        ? <image data-scene="harbor" data-moment={moment} href={`/glass/harbor-${moment}.svg`} width="100" height="124" preserveAspectRatio="none" />
         : <g class="film-engraving"><PhotoRollScene {scene} /></g>}
-      <rect x={shift} width="100" height="124" rx="3" fill="url(#roll-reflection)" />
+      <rect width="100" height="124" rx="3" fill="url(#roll-reflection)" />
     </svg>
   </g>
 </svg>

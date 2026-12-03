@@ -3,15 +3,15 @@ import FilmCell from './FilmCell.astro';
 ---
 <svg class="live-pair" viewBox="0 0 360 203" role="img" aria-labelledby="pair-title pair-description" focusable="false">
   <title id="pair-title">The two originals in a Live Photo</title>
-  <desc id="pair-description">A still HEIC and a MOV with three frames of the same mountain sit side by side inside one frosted folder.</desc>
+  <desc id="pair-description">A HEIC catches a harbor bird lifting off. Beside it, three MOV frames show the bird perched, lifting and gliding over the water. Both originals sit in one frosted folder.</desc>
   <defs><clipPath id="folder-lip"><path d="M15 151Q176 160 341 141v59H15z" /></clipPath></defs>
   <image class="glass-folder" href="/glass/folder.webp" x="20" y="45" width="320" height="154" preserveAspectRatio="none" />
   <g class="pair-still">
-    <FilmCell scene="mountains" x={60} y={8} width={102} height={114} />
+    <FilmCell scene="harbor" x={60} y={8} width={102} height={114} />
     <text x="111" y="146" text-anchor="middle">HEIC</text>
   </g>
   <g class="pair-motion">
-    {[0, 2, 4].map((shift,i) => <FilmCell scene="mountains" x={172+i*43} y={53} width={44} height={66} flip={i % 2 === 1} {shift} />)}
+    {(['perched', 'lifting', 'gliding'] as const).map((moment, i) => <FilmCell scene="harbor" x={172+i*43} y={53} width={44} height={66} flip={i % 2 === 1} {moment} />)}
     <text x="236" y="146" text-anchor="middle">MOV</text>
   </g>
   <image class="glass-folder" href="/glass/folder.webp" x="20" y="45" width="320" height="154" preserveAspectRatio="none" clip-path="url(#folder-lip)" />
