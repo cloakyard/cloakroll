@@ -4,7 +4,7 @@
   "dist": "apps/site/dist",
   "logo": "apps/site/public/cloakroll-mark-light.svg",
   "output": "assets/social/og.png",
-  "artwork": ".roll-frame",
+  "artwork": ".roll-strip",
   "headline": [
     "Your memories.",
     "In your hands."
@@ -13,7 +13,7 @@
     "Bring original photos and videos",
     "from your iPhone to your Mac."
   ],
-  "artAlt": "Five frosted film frames begin with a softly amber harbor bird lifting off above a pier.",
-  "imageAlt": "CloakRoll \u2014 Your memories. In your hands. Five frosted film frames begin with a softly amber harbor bird lifting off above a pier.",
-  "imagePath": "/og.png?v=ca3a33b086fb"
+  "artAlt": "A matte harbor print rests beside four photographs in a violet-edged filmstrip.",
+  "imageAlt": "CloakRoll \u2014 Your memories. In your hands. A matte harbor print rests beside four photographs in a violet-edged filmstrip.",
+  "imagePath": "/og.png?v=2ebdbf0afa28"
 }

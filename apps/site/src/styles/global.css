@@ -412,18 +412,10 @@ h3 {
   }
 }
 
-/* Five etched scenes fit the available width throughout the finite assembly. */
-.roll-artwork { height: clamp(9rem, 19vw, 16rem); position: relative; }
-.roll-strip {
-  display: flex;
-  position: absolute;
-  width: min(100%, 36rem);
-  top: 50%; left: 50%;
-  transform: translate(-50%, -50%);
-  filter: drop-shadow(1px 3px 2px color-mix(in srgb, var(--air-paper-ink) 17%, transparent));
-}
-.roll-frame { min-width: 0; flex: 1 1 0; transform-origin: center; }
-.roll-frame > svg { display: block; width: 100%; height: auto; }
+.roll-artwork { position: relative; }
+.roll-strip { display: block; width: min(100%, 34rem); height: clamp(13rem, 25vw, 21rem); margin-inline: auto; forced-color-adjust: none; }
+.roll-frame { transform-box: fill-box; transform-origin: center; }
+@media (max-height: 500px) and (orientation: landscape) { .roll-strip { height: 9rem; } }
 .privacy-copy { color: var(--air-ink-secondary); }
 .privacy-copy p + p, .privacy-copy > a { margin-top: var(--air-space-24); }
 .install > .detail + .detail { margin-top: var(--air-space-16); }
