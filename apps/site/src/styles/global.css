@@ -122,8 +122,11 @@ summary:focus-visible {
   font-size: var(--air-text-label);
 }
 .hero {
-  padding-top: var(--air-space-64);
-  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--air-space-48);
+  align-items: center;
+  padding-block: var(--air-space-64) var(--air-space-32);
 }
 .hero h1 {
   margin-top: var(--air-space-24);
@@ -137,14 +140,13 @@ summary:focus-visible {
 }
 .hero-lead {
   max-width: 34rem;
-  margin: var(--air-space-24) auto 0;
+  margin-top: var(--air-space-24);
   color: var(--air-ink-secondary);
   text-wrap: pretty;
 }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: var(--air-space-12);
   margin-top: var(--air-space-24);
 }
@@ -172,7 +174,7 @@ summary:focus-visible {
   width: 100%;
   height: auto;
   /* Match the captured window corners as the screenshot scales on smaller screens. */
-  border-radius: 2% / 3%;
+  border-radius: var(--air-radius-control);
 }
 figcaption {
   margin-top: var(--air-space-12);
@@ -208,7 +210,7 @@ h3 {
 }
 .features {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--air-space-32);
   margin-top: var(--air-space-32);
 }
@@ -217,6 +219,13 @@ h3 {
   min-width: 0;
   border-top: 1px solid var(--air-line);
   padding-block: var(--air-space-24);
+}
+#live-photo {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--air-space-24);
 }
 .features h3 {
   margin-top: var(--air-space-16);
@@ -265,24 +274,12 @@ h3 {
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
-.not-found h1 {
-  margin: var(--air-space-16) 0 var(--air-space-24);
-  font-size: var(--air-text-section);
-  letter-spacing: -0.045em;
-  line-height: 1.15;
+.site-shell:has(> .not-found) {
+  display: flex;
+  flex-direction: column;
 }
 .not-found {
-  padding-block: var(--air-space-96);
-  min-height: 60svh;
-}
-.not-found > div {
-  max-width: 36rem;
-}
-.not-found p {
-  color: var(--air-ink-secondary);
-}
-.not-found .air-button {
-  margin-top: var(--air-space-24);
+  flex: 1;
 }
 @media (hover: hover) and (pointer: fine) {
   .desktop-nav a:hover,
@@ -322,6 +319,9 @@ h3 {
   }
 }
 @container (max-width: 40rem) {
+  .hero, #live-photo { grid-template-columns: minmax(0, 1fr); }
+  .hero { row-gap: var(--air-space-16); }
+
   .frame {
     padding-inline: var(--air-space-16);
   }
@@ -378,9 +378,6 @@ h3 {
   .section {
     padding-block: var(--air-space-48);
   }
-  .not-found {
-    padding-block: var(--air-space-64);
-  }
 }
 @container (max-width: 22rem) {
   .brand span {
@@ -400,23 +397,11 @@ h3 {
   }
 }
 
-/* CloakRoll's finite filmstrip illustration; shared Air tokens remain unchanged. */
-.roll-artwork { height: 250px; position: relative; overflow: clip; margin-top: 8px; }
-.roll-strip { display: flex; width: 538px; padding: 4px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(var(--roll-scale, 1)); }
-.roll-frame { width: 106px; flex: none; padding: 6px; background: var(--air-surface-soft); border-block: 1px solid var(--air-line); transform-origin: center; }
-.roll-frame:first-child { border-radius: 8px 0 0 8px; border-left: 1px solid var(--air-line); }
-.roll-frame:last-child { border-radius: 0 8px 8px 0; border-right: 1px solid var(--air-line); }
-.roll-frame svg { display: block; width: 94px; height: 117px; border-radius: 2px; }
-.perforations { display: flex; justify-content: space-between; padding: 5px 3px; }
-.perforations i { width: 10px; height: 5px; background: var(--air-page); border: 1px solid var(--air-line); border-radius: 1px; }
+.roll-artwork { position: relative; }
+.roll-strip { display: block; width: min(100%, 34rem); height: clamp(13rem, 25vw, 21rem); margin-inline: auto; forced-color-adjust: none; }
+.roll-frame { transform-box: fill-box; transform-origin: center; }
+@media (max-height: 500px) and (orientation: landscape) { .roll-strip { height: 9rem; } }
 .privacy-copy { color: var(--air-ink-secondary); }
 .privacy-copy p + p, .privacy-copy > a { margin-top: var(--air-space-24); }
 .install > .detail + .detail { margin-top: var(--air-space-16); }
-@container (max-width: 40rem) {
-  .roll-artwork { height: 195px; }
-  .roll-strip { --roll-scale: .65; }
-  .wide-break { display: none; }
-}
-@container (max-width: 22rem) { .roll-strip { --roll-scale: .52; } }
-@media (max-height: 500px) and (orientation: landscape) { .roll-artwork { height: 150px; } .roll-strip { --roll-scale: .65; } }
-@container (min-width: 22.01rem) and (max-width: 24rem) { .roll-strip { --roll-scale: .60; } }
+@container (max-width: 40rem) { .wide-break { display: none; } }

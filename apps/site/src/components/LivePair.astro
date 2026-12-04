@@ -1,0 +1,89 @@
+---
+import FilmCell from './FilmCell.astro';
+const moments = ['perched', 'lifting', 'gliding'] as const;
+---
+<figure class="pair-example">
+  <svg class="live-pair" viewBox="0 0 380 242" role="img" aria-labelledby="pair-title pair-description" focusable="false">
+    <title id="pair-title">The two originals in a Live Photo</title>
+    <desc id="pair-description">One HEIC holds a harbor bird lifting off. Its MOV companion shows the bird perched, lifting and gliding. Both sit in the same archive sleeve.</desc>
+    <defs>
+      <path id="roll-folder-front" d="M20 173q0-4 5-4l143 5q10 0 15 4l7 4q4 2 9 1l153-20q5-1 5 4l-3 46q0 6-7 7l-307 9q-11 0-12-9Z"/>
+      <clipPath id="roll-folder-lip"><use href="#roll-folder-front"/></clipPath>
+    </defs>
+    <g filter="url(#roll-contact)">
+      <path d="M22 203 21 77q0-6 6-7l82-4q5 0 9 4l9 9 216-10q9 0 10 9l4 113-8 19-315 13Z" fill="url(#roll-pocket)" stroke="url(#roll-rim)" stroke-width="1.5"/>
+      <g id="roll-companions">
+        <g class="pair-still"><g transform="translate(38 18) rotate(-6 78 72)">
+          <FilmCell scene="harbor" width={156} height={151} caption="IMG_0142.HEIC" print />
+        </g></g>
+        <g class="pair-motion"><g transform="translate(184 9) rotate(5 77 78)">
+          <rect x=".5" y=".5" width="157" height="174" rx="3" fill="url(#roll-paper)" stroke="#bdb5a7"/>
+          <svg x="10" y="9" width="138" height="93" viewBox="0 0 100 100" preserveAspectRatio="none">
+            {moments.map(moment => <image data-exposure={moment} href={`/glass/harbor-${moment}.svg`} width="100" height="100"/>)}
+          </svg>
+          {moments.map((moment,i) => <g>
+            <FilmCell scene="harbor" x={10+i*46} y={108} width={45} height={41} {moment}/>
+            <path data-marker={moment} d={`M${15+i*46} 153h34`} stroke="#756186" stroke-width="2.6" stroke-linecap="round"/>
+          </g>)}
+          <text x="10" y="165" class="file-name">IMG_0142.MOV</text>
+        </g></g>
+      </g>
+      <g clip-path="url(#roll-folder-lip)">
+        <use href="#roll-folder-front" fill="#cfbfd9" fill-opacity=".5"/>
+        <use href="#roll-companions" transform="translate(1 2)" opacity=".33"/>
+        <use href="#roll-folder-front" fill="url(#roll-pocket)"/>
+        <use href="#roll-folder-front" filter="url(#roll-grain)" opacity=".08"/>
+      </g>
+      <use href="#roll-folder-front" fill="none" stroke="url(#roll-rim)" stroke-width="1.5"/>
+      <path d="m26 171 140 5q11 0 17 4l7 4q4 3 9 1l150-19" stroke="#fcf9ff" stroke-width="2" fill="none"/>
+      <path d="m38 223 307-9" stroke="#ede4f4" stroke-width="1.8"/>
+    </g>
+  </svg>
+  <figcaption hidden>
+    <output aria-live="polite">Frame 2 of 3 · Taking flight</output>
+    <button type="button">Next frame</button>
+  </figcaption>
+</figure>
+<script>
+  const figure = document.querySelector<HTMLElement>('.pair-example');
+  if (figure) {
+    const caption = figure.querySelector('figcaption')!;
+    const button = caption.querySelector('button')!;
+    const output = caption.querySelector('output')!;
+    const exposures = [['perched','On the pier'], ['lifting','Taking flight'], ['gliding','Over the water']] as const;
+    let index = 1;
+    button.addEventListener('click', () => {
+      index = (index + 1) % exposures.length;
+      const [moment, label] = exposures[index];
+      figure.dataset.moment = moment;
+      output.textContent = `Frame ${index+1} of 3 · ${label}`;
+    });
+    caption.hidden = false;
+  }
+</script>
+<style>
+  .pair-example { width: min(100%, 29rem); margin-inline: auto; }
+  .live-pair { display: block; width: 100%; height: auto; forced-color-adjust: none; }
+  .file-name { font: 600 10px ui-monospace, monospace; letter-spacing: .035em; fill: #483b50; }
+  [data-exposure], [data-marker] { display: none; }
+  .pair-example:not([data-moment]) :is([data-exposure="lifting"],[data-marker="lifting"]),
+  .pair-example[data-moment="lifting"] :is([data-exposure="lifting"],[data-marker="lifting"]),
+  .pair-example[data-moment="perched"] :is([data-exposure="perched"],[data-marker="perched"]),
+  .pair-example[data-moment="gliding"] :is([data-exposure="gliding"],[data-marker="gliding"]) { display: inline; }
+  figcaption:not([hidden]) { display: flex; align-items: center; justify-content: center; gap: var(--air-space-16); flex-wrap: wrap; color: var(--air-ink-secondary); font-size: var(--air-text-label); }
+  figcaption button { min-height: 44px; background: transparent; border: 0; color: var(--air-ink); font: inherit; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+  @media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none) {
+    .live-pair[data-align] { view-timeline: --pair-arrival block; }
+    :global(#live-photo:not(:target)) .live-pair[data-align] .pair-still {
+      animation: file-still 1ms linear both;
+      animation-range: entry 30% entry 72%;
+    }
+    :global(#live-photo:not(:target)) .live-pair[data-align] .pair-motion {
+      animation: file-motion 1ms linear both;
+      animation-range: entry 42% entry 92%;
+    }
+    :global(#live-photo:not(:target)) .live-pair[data-align] :is(.pair-still,.pair-motion) { animation-timeline: --pair-arrival; }
+    @keyframes file-still { from { transform: translate(-12px,-14px) rotate(-3deg); } to { transform: none; } }
+    @keyframes file-motion { from { transform: translate(12px,-17px) rotate(2deg); } to { transform: none; } }
+  }
+</style>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contractVersion": "1.8.6",
+  "contractVersion": "1.8.13",
   "note": "Presence in this inventory is not audit or validation. Preserve evidence when updating.",
   "surfaces": [
     {
@@ -34,6 +34,24 @@
       "notes": ""
     },
     {
+      "path": "apps/site/src/components/FilmCell.astro",
+      "kind": "app-surface",
+      "sourceReviewed": true,
+      "airImplemented": true,
+      "validated": true,
+      "states": [
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
+      ],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
+      "evidence": [
+        "docs/air/landing-glass-2026-12-03.md",
+        "docs/air/landing-artwork-2026-12-04.md"
+      ],
+      "notes": "Public website artifact validated in the glass landing review."
+    },
+    {
       "path": "apps/site/src/components/Footer.astro",
       "kind": "app-surface",
       "sourceReviewed": true,
@@ -47,6 +65,24 @@
         "docs/air/family-consistency-2026-10-30.md"
       ],
       "notes": " Air 1.2.5 public privacy/navigation software audit passes; policy meaning/dates and editor work preserved. Full product/device gates remain separate. Air 1.2.6 support link and footer software conformance pass across home/privacy/recovery; full product/device acceptance remains separate."
+    },
+    {
+      "path": "apps/site/src/components/GlassPigment.astro",
+      "kind": "app-surface",
+      "sourceReviewed": true,
+      "airImplemented": true,
+      "validated": true,
+      "states": [
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
+      ],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
+      "evidence": [
+        "docs/air/landing-glass-2026-12-03.md",
+        "docs/air/landing-artwork-2026-12-04.md"
+      ],
+      "notes": "Public website artifact validated in the glass landing review."
     },
     {
       "path": "apps/site/src/components/Header.astro",
@@ -73,35 +109,66 @@
       "notes": ""
     },
     {
+      "path": "apps/site/src/components/LivePair.astro",
+      "kind": "app-surface",
+      "sourceReviewed": true,
+      "airImplemented": true,
+      "validated": true,
+      "states": [
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
+      ],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
+      "evidence": [
+        "docs/air/landing-glass-2026-12-03.md",
+        "docs/air/landing-artwork-2026-12-04.md"
+      ],
+      "notes": "Public website artifact validated in the glass landing review."
+    },
+    {
       "path": "apps/site/src/components/PhotoRoll.astro",
       "kind": "app-surface",
       "sourceReviewed": true,
       "airImplemented": true,
-      "validated": false,
+      "validated": true,
       "states": [
         "explicit click/tap replay after completion",
         "busy press ignored without queue",
         "keyboard replay and inset focus",
         "static fallback without replay",
-        "delayed stylesheet readiness"
+        "delayed stylesheet readiness",
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
       ],
-      "viewports": [],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
       "evidence": [
+        "docs/air/evidence/element-audit-2026-12-04.json",
         "docs/air/safari-startup-2026-10-29.md",
-        "docs/air/artwork-replay-2026-10-29.md"
+        "docs/air/artwork-replay-2026-10-29.md",
+        "docs/air/landing-glass-2026-12-03.md",
+        "docs/air/landing-artwork-2026-12-04.md"
       ],
       "notes": " Air 1.3.0 replay passes Chrome/WebKit software checks; physical/assistive acceptance remains separate. Air 1.3.1 waits for CSS before token reads; two-second delayed styles pass in Chrome/WebKit."
     },
     {
       "path": "apps/site/src/components/PhotoRollScene.astro",
       "kind": "app-surface",
-      "sourceReviewed": false,
-      "airImplemented": false,
-      "validated": false,
-      "states": [],
-      "viewports": [],
-      "evidence": [],
-      "notes": ""
+      "sourceReviewed": true,
+      "airImplemented": true,
+      "validated": true,
+      "states": [
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
+      ],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
+      "evidence": [
+        "docs/air/landing-glass-2026-12-03.md",
+        "docs/air/landing-artwork-2026-12-04.md"
+      ],
+      "notes": "Public website artifact validated in the glass landing review."
     },
     {
       "path": "apps/site/src/layouts/BaseLayout.astro",
@@ -119,25 +186,41 @@
     {
       "path": "apps/site/src/pages/404.astro",
       "kind": "app-surface",
-      "sourceReviewed": false,
-      "airImplemented": false,
+      "sourceReviewed": true,
+      "airImplemented": true,
       "validated": false,
-      "states": [],
-      "viewports": [],
-      "evidence": [],
-      "notes": ""
+      "states": [
+        "Direct missing-page visit",
+        "JavaScript disabled",
+        "Return home",
+        "Enlarged text"
+      ],
+      "viewports": [
+        "Phone, tablet, laptop and desktop",
+        "Light and dark",
+        "16px and 32px root text"
+      ],
+      "evidence": [
+        "docs/air/evidence/recovery-layout-2026-12-04.json"
+      ],
+      "notes": "Browser coverage is recorded in the recovery layout evidence. Physical-device and assistive-technology acceptance remain open."
     },
     {
       "path": "apps/site/src/pages/index.astro",
       "kind": "app-surface",
-      "sourceReviewed": false,
-      "airImplemented": false,
-      "validated": false,
-      "states": [],
-      "viewports": [],
+      "sourceReviewed": true,
+      "airImplemented": true,
+      "validated": true,
+      "states": [
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
+      ],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
       "evidence": [
         "docs/air/landing-reveals-2026-11-24.md",
-        "docs/verification/RETINA-UI-2026-11-18.md"
+        "docs/verification/RETINA-UI-2026-11-18.md",
+        "docs/air/landing-glass-2026-12-03.md"
       ],
       "notes": "The November 18 review covers new native light and dark product captures at 390, 820, 1280 and 1600 CSS pixels."
     },
@@ -175,13 +258,21 @@
     {
       "path": "apps/site/src/styles/global.css",
       "kind": "app-surface",
-      "sourceReviewed": false,
-      "airImplemented": false,
-      "validated": false,
-      "states": [],
-      "viewports": [],
-      "evidence": [],
-      "notes": ""
+      "sourceReviewed": true,
+      "airImplemented": true,
+      "validated": true,
+      "states": [
+        "Glass landing: opening, artwork arrival, finished chapter, static or restricted motion and release action"
+      ],
+      "viewports": [
+        "320×568, 390×844, 844×390, 768×1024, 1024×768, 1280×720 and 1440×900; light and dark"
+      ],
+      "evidence": [
+        "docs/air/landing-glass-2026-12-03.md",
+        "docs/air/landing-artwork-2026-12-04.md",
+        "docs/air/evidence/recovery-layout-2026-12-04.json"
+      ],
+      "notes": "Public website artifact validated in the glass landing review."
     }
   ]
 }

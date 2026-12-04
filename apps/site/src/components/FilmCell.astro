@@ -1,0 +1,24 @@
+---
+import PhotoRollScene from './PhotoRollScene.astro';
+interface Props {
+  scene: 'harbor' | 'coast' | 'flowers' | 'city' | 'forest';
+  x?: number; y?: number; width?: number; height?: number;
+  moment?: 'perched' | 'lifting' | 'gliding'; print?: boolean; caption?: string;
+}
+const { scene, x = 0, y = 0, width = 112, height = 110, moment = 'lifting', print = false, caption = 'Harbor, 01' } = Astro.props;
+---
+<svg class="film-cell" {x} {y} {width} {height} viewBox="0 0 112 110" aria-hidden="true" focusable="false">
+  {print ? <rect x=".7" y=".7" width="110.6" height="108.6" rx="2" fill="url(#roll-paper)" stroke="#bdb5a7" stroke-width=".9"/> :
+    <g mask="url(#roll-perforations)">
+      <rect x=".6" y=".6" width="110.8" height="108.8" rx="3" fill="url(#roll-stock)" stroke="url(#roll-rim)" stroke-width="1.4"/>
+      <rect width="112" height="110" rx="3" filter="url(#roll-grain)" opacity=".075"/>
+      <path d="M2 12h108M2 98h108" stroke="#faece5" stroke-opacity=".44" stroke-width=".7"/>
+    </g>}
+  <svg x={print ? 6 : 4} y={print ? 6 : 14} width={print ? 100 : 104} height={print ? 83 : 81} viewBox="0 0 100 100" preserveAspectRatio="none">
+    {scene === 'harbor'
+      ? <image data-scene="harbor" data-moment={moment} href={`/glass/harbor-${moment}.svg`} width="100" height="100"/>
+      : <PhotoRollScene {scene}/>}
+    <rect width="100" height="100" fill="url(#roll-light)"/>
+  </svg>
+  {print && <text x="8" y="102" font-size="8" font-family="Georgia, serif" fill="#433744">{caption}</text>}
+</svg>
