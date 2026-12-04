@@ -1,0 +1,68 @@
+{
+  "product": "CloakRoll",
+  "date": "2026-12-04",
+  "airVersion": "1.8.13",
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "appearances": [
+    "light",
+    "dark"
+  ],
+  "coverage": {
+    "publicRoutes": {
+      "/": {
+        "axeScans": 8,
+        "unresolvedAutomatedViolations": 0,
+        "keyboardStopsChecked": 160,
+        "obscuredFocusStops": 0
+      },
+      "/404.html": {
+        "axeScans": 8,
+        "unresolvedAutomatedViolations": 0,
+        "keyboardStopsChecked": 104,
+        "obscuredFocusStops": 0
+      },
+      "/privacy/": {
+        "axeScans": 8,
+        "unresolvedAutomatedViolations": 0,
+        "keyboardStopsChecked": 160,
+        "obscuredFocusStops": 0
+      }
+    },
+    "artwork": {
+      "Photo roll": 8,
+      "Live Photo": 8
+    }
+  },
+  "observations": [
+    "A visibility observer could deliver departure and return together, causing Replay to stay disabled after a keyboard user returned to the completed filmstrip. The shared runtime uses the latest entry. Forty consecutive Chromium keyboard journeys passed, with a deterministic regression for both entry orders."
+  ],
+  "artworkLifecycle": "Movement, settled frame, replay, reduced motion and fallbacks were exercised in Chromium and WebKit.",
+  "build": {
+    "app": "cloakroll",
+    "entrySHA256": "83ba5835145bc0e598eb5ac3a9c6d5e5be8d55f117b9dbac39c27e7bc299512f",
+    "socialImageSHA256": "2ebdbf0afa2807d8201b6ff4f37546961eb19cb382b2612e608b9fe9e2f489af",
+    "policySHA256": "29425ec6aa9cdbfec9d2bc89175332515e9a40478e24cc78a2787f0c0e2bc267"
+  },
+  "limits": [
+    "Physical devices, spoken assistive technology and voice control",
+    "Production routing, native Mac app interiors and external downloads",
+    "Live model inference; consent was declined and Ask PDF responses used controlled fixtures"
+  ]
+}
