@@ -185,13 +185,24 @@
     {
       "path": "apps/site/src/pages/404.astro",
       "kind": "app-surface",
-      "sourceReviewed": false,
-      "airImplemented": false,
+      "sourceReviewed": true,
+      "airImplemented": true,
       "validated": false,
-      "states": [],
-      "viewports": [],
-      "evidence": [],
-      "notes": ""
+      "states": [
+        "Direct missing-page visit",
+        "JavaScript disabled",
+        "Return home",
+        "Enlarged text"
+      ],
+      "viewports": [
+        "Phone, tablet, laptop and desktop",
+        "Light and dark",
+        "16px and 32px root text"
+      ],
+      "evidence": [
+        "docs/air/evidence/recovery-layout-2026-12-04.json"
+      ],
+      "notes": "Browser coverage is recorded in the recovery layout evidence. Physical-device and assistive-technology acceptance remain open."
     },
     {
       "path": "apps/site/src/pages/index.astro",
@@ -257,7 +268,8 @@
       ],
       "evidence": [
         "docs/air/landing-glass-2026-12-03.md",
-        "docs/air/landing-artwork-2026-12-04.md"
+        "docs/air/landing-artwork-2026-12-04.md",
+        "docs/air/evidence/recovery-layout-2026-12-04.json"
       ],
       "notes": "Public website artifact validated in the glass landing review."
     }
