@@ -1,42 +1,14 @@
----
-import FilmCell from './FilmCell.astro';
-
-const frames = [
-  { scene: 'harbor', pose: 'translate(47 27) rotate(-8 89 87)', width: 178, height: 175 },
-  { scene: 'coast', pose: 'translate(140 149) rotate(4)', width: 67, height: 66 },
-  { scene: 'flowers', pose: 'translate(206 154) rotate(4)', width: 67, height: 66 },
-  { scene: 'city', pose: 'translate(272 159) rotate(4)', width: 67, height: 66 },
-  { scene: 'forest', pose: 'translate(338 164) rotate(4)', width: 67, height: 66 },
-] as const;
----
-<div class="roll-artwork air-artwork">
-  <svg class="roll-strip" viewBox="15 3 406 250" aria-hidden="true" focusable="false">
-    <g filter="url(#roll-contact)">
-      {frames.map(({scene, pose, width, height}) => <g transform={pose}><g class="roll-frame">
-        <FilmCell {scene} {width} {height} print={scene === 'harbor'} />
-      </g></g>)}
-    </g>
-  </svg>
+<div class="roll-artwork air-artwork air-composer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="/composer/cloakroll-opening-dark.webp" />
+    <img src="/composer/cloakroll-opening-light.webp" alt="" width="1200" height="900" fetchpriority="high" />
+  </picture>
   <button class="air-artwork-replay" type="button" aria-label="Replay CloakRoll animation" hidden />
 </div>
 <script>
-  import { mountAirArtwork } from '../../../../docs/air/artwork.mjs';
-  const root = document.querySelector<HTMLElement>('.roll-artwork');
-  if (root) {
-    const frames = [...root.querySelectorAll<SVGGElement>('.roll-frame')];
-    mountAirArtwork(root, {
-      settle() { /* The HTML/CSS is the complete, still composition. */ },
-      async run(animate) {
-        await animate(frames.map((element, index) => ({
-          element,
-          keyframes: [
-            { transform: `translate(${(2-index)*21}px, ${10+Math.abs(2-index)*5}px) rotate(${(index-2)*-7}deg) scale(.88)`, opacity: .6, offset: 0 },
-            { transform: `translate(${(2-index)*8}px, ${Math.abs(2-index)*-4}px) rotate(${(index-2)*4}deg) scale(.98)`, opacity: 1, offset: .65 },
-            { transform: 'translate(0,0) rotate(0deg) scale(1)', opacity: 1, offset: 1 },
-          ],
-          options: { duration: 2100, delay: index*140, easing: getComputedStyle(root).getPropertyValue('--air-ease-out').trim() },
-        })));
-      },
-    });
+  import { mountComposer } from '../../../../docs/air/composer.mjs';
+
+  for (const root of document.querySelectorAll<HTMLElement>('.roll-artwork')) {
+    mountComposer(root, 80, 2660);
   }
 </script>
