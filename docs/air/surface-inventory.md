@@ -24,7 +24,7 @@ light/dark, reduced motion and keyboard/touch modes as specified in DESIGN.md.
 | `apps/site/src/components/PhotoRoll.astro`      | app-surface    | Done         | Done               | Done       |
 | `apps/site/src/components/PhotoRollScene.astro` | app-surface    | Done         | Done               | Done       |
 | `apps/site/src/layouts/BaseLayout.astro`        | app-surface    | Pending      | Pending            | Pending    |
-| `apps/site/src/pages/404.astro`                 | app-surface    | Pending      | Pending            | Pending    |
+| `apps/site/src/pages/404.astro`                 | app-surface    | Done         | Done               | Pending    |
 | `apps/site/src/pages/index.astro`               | app-surface    | Done         | Done               | Done       |
 | `apps/site/src/pages/privacy.astro`             | app-surface    | Done         | Done               | Pending    |
 | `apps/site/src/styles/air.css`                  | app-surface    | Done         | Done               | Pending    |

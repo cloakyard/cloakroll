@@ -2,9 +2,9 @@
   "name": "CloakRoll",
   "url": "https://roll.cloakyard.com/",
   "dist": "apps/site/dist",
-  "logo": "apps/site/public/cloakroll-mark-light.svg",
+  "logo": "apps/site/public/composer/cloakroll-light.webp",
   "output": "assets/social/og.png",
-  "artwork": ".roll-strip",
+  "artwork": ".air-composer > picture",
   "headline": [
     "Your memories.",
     "In your hands."
@@ -13,7 +13,7 @@
     "Bring original photos and videos",
     "from your iPhone to your Mac."
   ],
-  "artAlt": "A matte harbor print rests beside four photographs in a violet-edged filmstrip.",
-  "imageAlt": "CloakRoll \u2014 Your memories. In your hands. A matte harbor print rests beside four photographs in a violet-edged filmstrip.",
-  "imagePath": "/og.png?v=2ebdbf0afa28"
+  "artAlt": "Two harbor photographs show successive moments above a violet filmstrip.",
+  "imageAlt": "CloakRoll — Your memories. In your hands. Two harbor photographs show successive moments above a violet filmstrip.",
+  "imagePath": "/og.png?v=eb34df057fec"
 }

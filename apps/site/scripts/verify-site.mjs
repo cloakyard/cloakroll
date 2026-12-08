@@ -26,13 +26,13 @@ for (const page of pages) {
 const home = read('dist/index.html');
 assert.match(home, /href="#download"[^>]*>.*?Download CloakRoll/s);
 assert.ok(home.includes('id="live-photo"') && home.includes('id="pair-title"'));
-assert.equal((home.match(/class="roll-frame"/g) ?? []).length, 5);
-assert.equal((home.match(/data-moment="lifting"/g) ?? []).length, 3, 'The held photograph is also the middle motion frame');
+for (const theme of ['light', 'dark']) {
+  assert.ok(home.includes('/composer/cloakroll-opening-' + theme + '.webp'));
+  assert.ok(existsSync('dist/composer/cloakroll-opening-motion-' + theme + '.webp'));
+}
+assert.equal((home.match(/data-moment="lifting"/g) ?? []).length, 2, 'The held photograph is also the middle motion frame');
 for (const moment of ['perched', 'lifting', 'gliding']) {
   assert.ok(home.includes(`href="/glass/harbor-${moment}.svg"`), `Missing original exposure: ${moment}`);
-}
-for (const scene of ['coast', 'flowers', 'city', 'forest']) {
-  assert.ok(home.includes(`data-scene="${scene}"`), `Missing hero frame: ${scene}`);
 }
 assert.match(home, /https:\/\/github\.com\/cloakyard\/cloakroll\/releases/);
 assert.match(read('dist/404.html'), /name="robots" content="noindex"/);
