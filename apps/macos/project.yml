@@ -26,7 +26,7 @@ settings:
 packages:
   Sparkle:
     url: https://github.com/sparkle-project/Sparkle
-    exactVersion: 2.10.1
+    exactVersion: 2.11.2
   CloakRollCore:
     path: Packages/CloakRollCore
 targets:

@@ -135,7 +135,7 @@ avoids inherited agent Git configuration interfering with SwiftPM. See
 | Build and packaging | XcodeGen, SwiftLint, hdiutil and pinned build-time dmgbuild tooling |
 
 GRDB 7.12.1 is the core’s only third-party Swift dependency; its MIT notice and privacy manifest
-ship in the app. The app also embeds pinned Sparkle 2.10.1 and its license notices. The installer
+ship in the app. The app also embeds pinned Sparkle 2.11.2 and its license notices. The installer
 tools are build-only dependencies.
 
 To prepare a dated beta and DMG, follow the setup in [Release](docs/RELEASE.md), then run:

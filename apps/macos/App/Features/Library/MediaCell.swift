@@ -11,6 +11,7 @@ struct MediaCell: View {
     @State private var thumbnailDemand = ThumbnailDemand.none
 
     private var selected: Bool { model.selection.selectedIDs.contains(asset.id) }
+    private var fileHelp: LocalizedStringKey { "\(asset.filename) · \(Format.bytes(asset.byteCount))" }
 
     var body: some View {
         Button(action: onSelect) {
@@ -57,7 +58,7 @@ struct MediaCell: View {
         .accessibilityActions {
             MediaItemActions(asset: asset, model: model, showsDivider: false)
         }
-        .help("\(asset.filename) · \(Format.bytes(asset.byteCount))")
+        .help(fileHelp)
         .simultaneousGesture(TapGesture(count: 2).onEnded { model.infoAsset = asset })
         .contextMenu {
             MediaItemActions(asset: asset, model: model, showsDivider: true)
